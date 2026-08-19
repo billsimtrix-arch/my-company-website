@@ -1,0 +1,8 @@
+{
+  "title": "Sample Project — Replace or Delete Me",
+  "category": "BMS Systems",
+  "image": "/uploads/placeholder.jpg",
+  "description": "This is a sample entry created so the gallery folder exists in git. Edit or delete it from /admin once you add real projects.",
+  "featured": false,
+  "order": 999
+}
